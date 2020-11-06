@@ -37,5 +37,6 @@ ___
 
 ------------
 ### 스키마
+![ER 모델](https://user-images.githubusercontent.com/51199690/98382977-40880400-208f-11eb-8e80-8f099dbe8d5a.JPG)
 
 
