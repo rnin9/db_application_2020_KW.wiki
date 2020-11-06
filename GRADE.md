@@ -1,15 +1,15 @@
 ### **담당자 : 오영헌**
 ***
-목차
-[1. 개요](https://github.com/rnin9/db_application_2020_KW/wiki/GRADE#1-개요)
-[2. 속성 & DDL](https://github.com/rnin9/db_application_2020_KW/wiki/GRADE#2-%EC%86%8D%EC%84%B1--ddl)
-3. 기능
+#목차
+ [1. 개요](#개요)
+ [2. 속성 & DDL](#속성)
+ [3. 기능](#기능)
 
 
-## 1. 개요
+## 1. 개요<a name="개요"></a>
 GRADE 테이블은 이번 프로젝트에서 학생의 수강 정보 및 학점, 평점 정보를 관리하는 테이블이다.
 
-## 2. 속성 & DDL
+## 2. 속성 & DDL<a name="속성"></a>
 GRADE 테이블은 6개의 속성으로 이루어져 있다. GRADE 테이블의 DDL은 다음과 같다.
 ```
 CREATE TABLE `GRADE` (
@@ -28,7 +28,7 @@ CREATE TABLE `GRADE` (
 PK로는 user_id, course_code, year, semester 4개를 엮어서 사용한다.
 FK로는 USER 테이블에서 userID를 참조하는 GRADE_FK1과 COURSE 테이블에서 Course_num을 참조하는 GRADE_FK2가 존재한다.
 
-## 3. 기능
+## 3. 기능<a name="기능"></a>
 GRADE 테이블에서 구현되어 있는 기능은 다음과 같다.
 - 학점계산 기능
   - 전체 이수학점 계산 기능
