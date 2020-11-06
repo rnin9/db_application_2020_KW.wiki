@@ -1,11 +1,7 @@
   ## 목차
 
- [1. 개요](#1-개요)
+ [HOME](#https://github.com/rnin9/db_application_2020_KW/wiki)
 
- [2. 속성 & DDL](#2-속성--ddl)
+ [GRADE](#https://github.com/rnin9/db_application_2020_KW/wiki/GRADE)
 
- [3. 기능](#3-기능)
-
- [4. 테이블 관계](#4-테이블-관계)
-
- [5. 코드](#5-코드)
+ [제안서](#https://github.com/rnin9/db_application_2020_KW/wiki/%EC%A0%9C%EC%95%88%EC%84%9C)
