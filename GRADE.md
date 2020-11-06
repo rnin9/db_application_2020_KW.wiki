@@ -2,9 +2,9 @@
 ***
 ```
 목차
-1. 개요
-2. 속성 & DDL
-
+[1. 개요](https://github.com/rnin9/db_application_2020_KW/wiki/GRADE#1-개요)
+[2. 속성 & DDL](https://github.com/rnin9/db_application_2020_KW/wiki/GRADE#2-%EC%86%8D%EC%84%B1--ddl)
+3. 기능
 ```
 
 ## 1. 개요
