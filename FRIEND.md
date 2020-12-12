@@ -17,6 +17,8 @@
 ## 1. 개요
 FRIEND table은 social기능의 핵심으로, User사이 성적, 시간표를 공유하는 기능을 제공한다.   
 
+&nbsp;
+
 ## 2. 속성 & DDL
 FRIEND 테이블은 5개의 속성으로 이루어져 있고, 2개의 FOREIGNKEY와 composite PRIMARYKEY를 가진다.
 ```
@@ -34,6 +36,7 @@ CREATE TABLE FRIEND(
  );
 ```
 
+&nbsp;
 ## 3. 기능
 GRADE 테이블에서 구현되어 있는 기능은 다음과 같다.
 - 학점계산 기능
