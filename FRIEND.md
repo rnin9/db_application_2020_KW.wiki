@@ -18,23 +18,21 @@
 FRIEND table은 social기능의 핵심으로, User사이 성적, 시간표를 공유하는 기능을 제공한다.   
 
 ## 2. 속성 & DDL
-GRADE 테이블은 6개의 속성으로 이루어져 있다. GRADE 테이블의 DDL은 다음과 같다.
+FRIEND 테이블은 5개의 속성으로 이루어져 있고, 2개의 FOREIGNKEY와 composite PRIMARYKEY를 가진다.
 ```
-CREATE TABLE `GRADE` (
-  `user_id` varchar(15) NOT NULL DEFAULT '',
-  `course_code` char(11) NOT NULL DEFAULT '',
-  `year` year(4) NOT NULL,
-  `semester` decimal(2,1) NOT NULL DEFAULT '0.0',
-  `grade` decimal(2,1) DEFAULT NULL,
-  `Retake` tinyint(1) DEFAULT '0',
-  PRIMARY KEY (`user_id`,`course_code`,`year`,`semester`),
-  KEY `GRADE_FK2` (`course_code`),
-  CONSTRAINT `GRADE_FK1` FOREIGN KEY (`user_id`) REFERENCES `USER` (`userID`),
-  CONSTRAINT `GRADE_FK2` FOREIGN KEY (`course_code`) REFERENCES `COURSE` (`Course_num`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8
+CREATE TABLE FRIEND(
+    userID varchar(30) not null,
+    friendID varchar(30) not null,
+    scheduleShare bool default FALSE,                            
+    gradeShare bool default FALSE,                               
+    friendGrant  bool default FALSE,                                    
+    CONSTRAINT FK_FR_USERID
+    FOREIGN KEY(userID) REFERENCES USER(userID),               
+    CONSTRAINT FK_FR_FRIENDID
+    FOREIGN KEY(friendID) REFERENCES USER(userID),             
+    CONSTRAINT PRIMARY KEY(userID,friendID)
+ );
 ```
-PK로는 user_id, course_code, year, semester 4개를 엮어서 사용한다.
-FK로는 USER 테이블에서 userID를 참조하는 GRADE_FK1과 COURSE 테이블에서 Course_num을 참조하는 GRADE_FK2가 존재한다.
 &nbsp;
 
 ## 3. 기능
