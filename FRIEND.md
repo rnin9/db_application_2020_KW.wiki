@@ -33,7 +33,6 @@ CREATE TABLE FRIEND(
     CONSTRAINT PRIMARY KEY(userID,friendID)
  );
 ```
-&nbsp;
 
 ## 3. 기능
 GRADE 테이블에서 구현되어 있는 기능은 다음과 같다.
